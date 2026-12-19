@@ -20,9 +20,6 @@ coding-samples/
     └── products.csv
 ```
 
-Comment conventions in the do-files: `*` marks a part, `**` a section, `//` a note on the line or block below it.
-
----
 
 ## Project 1: Migration to Special Economic Zones (SEZs) in China
 
